@@ -9,7 +9,7 @@ export const SITE_URL =
 
 export const SITE_LOCALE = "en" as const;
 
-export const WALLET_URL = "https://omanga.useinclude.com/" as const;
+export const WALLET_URL = "https://app.omanga.biz/" as const;
 
 export const INSTAGRAM_URL = "https://www.instagram.com/omanga_services/" as const;
 
